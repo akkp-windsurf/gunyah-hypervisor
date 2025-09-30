@@ -5,6 +5,8 @@
 Gunyah is a high performance, scalable and flexible hypervisor built for
 demanding battery powered, real-time, safety and security use cases.
 
+<!-- Dummy comment added for testing PR functionality -->
+
 The Gunyah Hypervisor open source project provides a reference Type-1
 hypervisor configuration suitable for general purpose hosting of multiple
 trusted and dependent VMs.
